@@ -1,0 +1,27 @@
+class student:
+    name = input("What is your name?: ")
+    age = 12
+    classTeacher="Miss Ben"
+    
+    def show_details(self):
+        print("\nThe details of student: ")
+        print(f"Name: {self.name}")
+        print(f"Age: {self.age}")
+        print(f"Class teacher: {self.classTeacher}")
+    
+    def change_details(self):
+        print("\n")
+        self.age=int(input("Please update your age: "))
+        self.name=input("Please update your student name: ")
+        print("details are updated")
+
+print(student.age)
+print(student.classTeacher)
+
+# creating an object
+
+student1=student()
+
+student1.show_details()
+student1.change_details()
+student1.show_details()
